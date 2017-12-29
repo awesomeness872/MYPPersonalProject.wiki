@@ -1,4 +1,4 @@
-Welcome to the MYPPersonalProject wiki!
+## Welcome to the MYPPersonalProject wiki!
 
 To see what you can do in the current release, find 'Features' in the sidebar
 
