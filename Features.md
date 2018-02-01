@@ -18,6 +18,6 @@ Features currently implemented and _mostly_ working:
 
 *Equip armor
 
-*Have a more stable experience than last Pre-Alpha
+*Have a more stable experience than first Pre-Alpha
 
 *Find bugs so I can fix them!
