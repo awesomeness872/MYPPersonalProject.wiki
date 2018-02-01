@@ -24,4 +24,8 @@ Reload: R
 
 Inventory: F
 
+Weapon Inventory: G
+
+Armor Inventory: C
+
 
