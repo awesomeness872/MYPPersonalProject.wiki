@@ -6,7 +6,7 @@ Features currently implemented and _mostly_ working:
 
 *Shoot the enemies in the next room
 
-*Melee attack the nemies in the next room
+*Melee attack the enemies in the next room
 
 *Run, sprint, walk, jump and look down the gun sights
 
@@ -15,5 +15,9 @@ Features currently implemented and _mostly_ working:
 *Go first person or third person
 
 *Save and load the game
+
+*Equip armor
+
+*Have a more stable experience than last Pre-Alpha
 
 *Find bugs so I can fix them!
